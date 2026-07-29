@@ -4,6 +4,57 @@ Registro de todas as alterações no site da Metrix Mídia. Atualizar a cada ses
 
 ---
 
+## [2026-07-29] — Correção massiva de indexação GSC (PR #3 + deploy VPS + Vercel + Nginx)
+
+Diagnóstico: GSC reportava 22 indexadas vs 48 não indexadas. Seis problemas independentes resolvidos.
+
+### Fase 0 — Reconciliação de drift VPS→repo
+- 3 LPs e 7 artigos de blog publicados direto na VPS sincronizados para o repositório (branch `fix/indexacao-2026-07`)
+- `blog/index.html` atualizado de 40 para 51 artigos
+
+### Fase 1 — Metadados (`scripts/fix-head.py`)
+- Corrigido vazamento de template Python (`{{`→`{`) nos 7 artigos mais recentes
+- Removidos 7 blocos `FAQPage` JSON-LD inválidos (sem FAQ visível no corpo)
+- Injetadas tags `<link rel="canonical">` absolutas em **todos** os HTMLs legítimos
+- Adicionada `<meta name="description">` otimizada na Home
+- JSON-LD de Article e BreadcrumbList reescrito com dados corretos por artigo
+- Validador automático `--audit` integrado ao script (zero erros)
+
+### Fase 2 — Links internos
+- `case/index.html`: 6 links estáticos `<a>` injetados em `#caseList` (progressive enhancement para Googlebot sem JS)
+- `blog/index.html`: 4 artigos órfãos religados no grid, contador atualizado para 51
+- Tags mortas nos rodapés de artigos convertidas de `<a href="/blog/tags/...">` para `<span>` estilizado
+- Links de `/politica-de-privacidade` (sem extensão) corrigidos para `/politica-de-privacidade.html` em 6 páginas
+
+### Fase 3 — Sitemap + 404
+- `scripts/gen-sitemap.py`: gerador determinístico de sitemap com lastmod do git — 65 URLs
+- `sitemap.xml` gerado e deployado
+- `404.html` criada com design integrado ao site e `noindex`
+
+### Clone Vercel
+- `vercel.json` atualizado para redirect 308 wildcard (`/(.*)`→`https://metrixmidia.com.br/$1`)
+- Deployado via `vercel deploy --prod` — `metrixmidia-site.vercel.app` agora redireciona permanentemente
+
+### Nginx (VPS)
+- `try_files $uri $uri/ /index.html;` → `try_files $uri $uri/ =404;` (mata soft-404)
+- `error_page 404 /404.html;` (página de erro customizada)
+- `location = /politica-de-privacidade { return 301 ... }` (redirect sem extensão)
+- Bloco `encantos-interno` (SPA) preservado com fallback isolado
+- Backup em `site.conf.bak-20260729-1404`
+- 10 dashboards de cliente validados (todos 200 OK)
+
+### Validação
+- `fix-head.py --audit`: ✅ zero erros (canonicals, descriptions, JSON-LD, noindex)
+- VPS gate: 65 URLs 200, 10 dashboards intactos, soft-404 eliminado
+- Vercel: 308 confirmado em raiz e paths profundos
+
+### Ações manuais pendentes (GSC)
+1. Submeter `sitemap.xml` no Search Console (Sitemaps → Adicionar)
+2. Solicitar re-indexação das páginas prioritárias via "Inspecionar URL"
+3. Monitorar cobertura nos próximos 7–14 dias
+
+---
+
 ## [2026-06-23] — Depoimento em vídeo (Italo Santos / Academia de Tênis de Mesa)
 
 ### Vídeo self-hosted
