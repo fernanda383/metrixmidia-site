@@ -97,7 +97,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(9,9,9,.94);border-bottom
 /* Planos */
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:clamp(40px,5vw,64px)}
 .plan{background:var(--paper-2);border:1px solid var(--paper-line);border-radius:28px;padding:clamp(26px,3.4vw,44px);display:flex;flex-direction:column}
-.plan h3{font-size:clamp(1.5rem,2.4vw,2rem)}
+.group{margin-top:clamp(40px,5vw,60px);font-size:1.35rem}
+.group+.plans{margin-top:20px}
+.plan h4{font-family:Sora,sans-serif;font-weight:600;letter-spacing:-.03em;line-height:1.2;margin:0;font-size:clamp(1.5rem,2.4vw,2rem)}
 .plan .who{color:var(--muted-ink);margin-top:10px}
 .price{font:600 clamp(2.2rem,4.4vw,3.4rem)/1 Sora,sans-serif;letter-spacing:-.045em;margin:28px 0 26px}
 .price small{display:block;margin-bottom:8px;font:400 1rem/1.5 Inter,sans-serif;letter-spacing:0;color:var(--muted-ink)}
@@ -106,6 +108,10 @@ header{position:sticky;top:0;z-index:50;background:rgba(9,9,9,.94);border-bottom
 .plan li{padding-left:24px;position:relative}
 .plan li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:var(--ink);border-radius:5px 5px 5px 1px}
 .plan .btn{margin-top:auto}
+.plan.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.plan.dark .who,.plan.dark .price small{color:var(--muted)}
+.plan.dark li::before{background:var(--yellow)}
+.plan.dark :focus-visible{outline-color:var(--yellow)}
 .extra{margin-top:20px;border-radius:28px;background:var(--yellow);padding:clamp(24px,3vw,36px) clamp(26px,3.4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(24px,5vw,64px)}
 .extra h3{margin-bottom:6px}
 
@@ -115,6 +121,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(9,9,9,.94);border-bottom
 .big{font:600 clamp(2.8rem,6.4vw,5.2rem)/1 Sora,sans-serif;letter-spacing:-.055em;margin:18px 0 12px}
 .case p{max-width:48ch}
 .case .note{margin-top:14px;font-size:.95rem}
+.cars{width:100%;border-collapse:collapse;align-self:start}
+.cars th,.cars td{text-align:left;padding:15px 12px 15px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.cars th:not(:first-child),.cars td{text-align:right}
+.cars td:last-child,.cars th:last-child{padding-right:0}
+.cars tbody th{font-weight:600}
+.cars thead th{color:var(--muted);font-weight:400;font-size:.95rem;border-bottom:3px solid var(--yellow)}
 .report{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:center}
 .report h3{font-size:clamp(1.5rem,2.6vw,2.2rem)}
 .sheet{background:var(--paper);color:var(--ink);border-radius:var(--r);padding:clamp(20px,3vw,36px)}

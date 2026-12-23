@@ -6,10 +6,10 @@ Registro de todas as alterações no site da Metrix Mídia. Atualizar a cada ses
 
 ## [2026-12-23] — Nova home (aguardando aprovação e publicação)
 
-- Home reescrita para clínicas e B2B, com a Bia no centro, dois planos com preço inicial, provas anonimizadas e FAQ com schema.
+- Home reescrita para clínicas e B2B, com a Bia no centro, quatro planos com preço inicial, um case anonimizado e FAQ com schema.
 - CSS próprio em `css/home.css` e fontes locais; a home deixa de usar o Tailwind por CDN.
 - `/automacao-comercial/` e `/gestao-de-trafego-pago/`: textos alinhados aos planos (SDR na mensalidade, implantação à parte).
-- **Publicar somente depois da correção de consentimento** (`tracking-gtm.js` versão `20261222-2`).
+- Script da Promptado removido de todas as páginas (ferramenta fora de uso).
 
 ---
 
