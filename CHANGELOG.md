@@ -4,6 +4,15 @@ Registro de todas as alterações no site da Metrix Mídia. Atualizar a cada ses
 
 ---
 
+## [2026-12-23] — Nova home (aguardando aprovação e publicação)
+
+- Home reescrita para clínicas e B2B, com a Bia no centro, dois planos com preço inicial, provas anonimizadas e FAQ com schema.
+- CSS próprio em `css/home.css` e fontes locais; a home deixa de usar o Tailwind por CDN.
+- `/automacao-comercial/` e `/gestao-de-trafego-pago/`: textos alinhados aos planos (SDR na mensalidade, implantação à parte).
+- **Publicar somente depois da correção de consentimento** (`tracking-gtm.js` versão `20261222-2`).
+
+---
+
 ## [2026-07-29] — Correção massiva de indexação GSC (PR #3 + deploy VPS + Vercel + Nginx)
 
 Diagnóstico: GSC reportava 22 indexadas vs 48 não indexadas. Seis problemas independentes resolvidos.
