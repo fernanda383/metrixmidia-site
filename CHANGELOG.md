@@ -4,7 +4,12 @@ Registro de todas as alterações no site da Metrix Mídia. Atualizar a cada ses
 
 ---
 
-## [2026-12-23] — Nova home (aguardando aprovação e publicação)
+## [2026-12-23] — Ajustes após a nova home
+
+- Home: planos sem fidelidade (aviso de 30 dias), titularidade de conta e pixel no FAQ e case da Academia de Tênis de Mesa com nome e link.
+- `/gestao-mensal-marketing-vale-do-paraiba/`: canonical adicionado; segue `noindex`, por ser página de campanha.
+
+## [2026-12-23] — Nova home
 
 - Home reescrita para empresas que vendem por conversa, com a Bia no centro, quatro planos com preço inicial, três cases anonimizados e FAQ com schema.
 - CSS próprio em `css/home.css` e fontes locais; a home deixa de usar o Tailwind por CDN.
