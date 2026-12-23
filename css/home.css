@@ -121,6 +121,11 @@ header{position:sticky;top:0;z-index:50;background:rgba(9,9,9,.94);border-bottom
 .big{font:600 clamp(2.8rem,6.4vw,5.2rem)/1 Sora,sans-serif;letter-spacing:-.055em;margin:18px 0 12px}
 .case p{max-width:48ch}
 .case .note{margin-top:14px;font-size:.95rem}
+.case h3{font-size:1.15rem}
+.big.flow{font-size:clamp(2.2rem,4.2vw,3.5rem);line-height:1.05;letter-spacing:-.045em}
+.price s{text-decoration-thickness:2px}
+.save{margin:-10px 0 24px;color:var(--muted)}
+.save strong{color:var(--yellow);font-weight:600}
 .cars{width:100%;border-collapse:collapse;align-self:start}
 .cars th,.cars td{text-align:left;padding:15px 12px 15px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
 .cars th:not(:first-child),.cars td{text-align:right}
