@@ -37,6 +37,14 @@
         .breadcrumb a { color:#F2E846; text-decoration:none; }
         .breadcrumb span { margin:0 8px; }
         *:focus-visible { outline:2px solid var(--brand-accent); outline-offset:4px; }
+
+        .metrix-form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+        .metrix-form-grid label { display:block; font-size:14px; color:#e5e5e5; }
+        .metrix-form-grid input,.metrix-form-grid select { display:block; width:100%; margin-top:8px; padding:12px 14px; border:1px solid #444; border-radius:10px; color:#fff; background:#141414; font:inherit; }
+        .metrix-form-consent { display:flex; gap:12px; align-items:flex-start; margin:24px 0; font-size:14px; color:#bfbfbf; line-height:1.5; }
+        .metrix-form-consent input { margin-top:4px; width:18px; height:18px; flex-shrink:0; accent-color:#F2E846; }
+        #metrix-diagnostic-form button:disabled { opacity:.65; cursor:default; }
+        @media(max-width:640px) { .metrix-form-grid { grid-template-columns:1fr; } }
     </style>
     <script type="application/ld+json">
 {
@@ -165,6 +173,7 @@
   ]
 }
     </script>
+<script async src="https://app.promptado.com/v1/analytics.js?key=pk_fddcf7a7e0c895b00309423120d0e70d"></script>
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-[#F2E846]/30 selection:text-white">
 
@@ -177,7 +186,7 @@
       <a href="/gestao-de-anuncios-marketplaces/" style="font-size:1.4rem;font-weight:600;color:#f5f5f5;text-decoration:none;padding:.5rem 1rem;">Marketplaces</a>
       <a href="/case/" style="font-size:1.4rem;font-weight:600;color:#f5f5f5;text-decoration:none;padding:.5rem 1rem;">Cases</a>
       <a href="/blog/" style="font-size:1.4rem;font-weight:600;color:#f5f5f5;text-decoration:none;padding:.5rem 1rem;">Blog</a>
-      <a href="https://wa.me/5511983414590" style="font-size:1.2rem;font-weight:700;color:#000;background:#F2E846;padding:.75rem 2rem;border-radius:99px;text-decoration:none;">Fale Conosco</a>
+      <a href="#diagnostico" style="font-size:1.2rem;font-weight:700;color:#000;background:#F2E846;padding:.75rem 2rem;border-radius:99px;text-decoration:none;">Fale Conosco</a>
     </div>
 
     <nav class="fixed w-full z-50 top-0 bg-[#0a0a0a]/70 backdrop-blur-xl border-b border-white/5" style="z-index:9999;" aria-label="Navegação principal">
@@ -193,7 +202,7 @@
                 <a href="/blog/" class="nav-link hover:text-white">Blog</a>
             </div>
             <div class="flex items-center gap-3">
-              <a href="https://wa.me/5511983414590" class="btn-hover text-sm hidden md:inline-flex bg-white/10 hover:bg-white/15 border border-white/5 px-5 py-2.5 rounded-full font-medium backdrop-blur-md text-white">Fale Conosco</a>
+              <a href="#diagnostico" class="btn-hover text-sm hidden md:inline-flex bg-white/10 hover:bg-white/15 border border-white/5 px-5 py-2.5 rounded-full font-medium backdrop-blur-md text-white">Fale Conosco</a>
               <button id="mobile-menu-open" class="md:hidden flex flex-col gap-1.5 p-2 rounded-lg hover:bg-white/10 transition-colors duration-200" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
                 <span class="block w-6 h-0.5 bg-white"></span><span class="block w-6 h-0.5 bg-white"></span><span class="block w-4 h-0.5 bg-white"></span>
               </button>
@@ -211,8 +220,30 @@
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-xs font-medium tracking-wide mb-8 text-gray-300 border border-white/10">Tráfego Pago no Vale do Paraíba</div>
             <h1 class="text-4xl md:text-6xl font-medium tracking-tight mb-6 leading-[1.1]">Agência de tráfego pago no <span class="italic text-transparent bg-clip-text bg-gradient-to-r from-[#FFF5A5] to-[#F2E846] pr-[0.1em]">Vale do Paraíba.</span></h1>
             <p class="mt-4 text-lg md:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed font-light">De Pindamonhangaba para toda a região: Google, Meta, Mercado Livre e Shopee Ads conduzidos com método e prova de resultado.</p>
-            <div class="mt-10"><a href="https://wa.me/5511983414590?text=Quero%20tr%C3%A1fego%20pago%20para%20minha%20empresa%20no%20Vale%20do%20Para%C3%ADba" class="btn-hover bg-[#F2E846] text-black px-8 py-4 rounded-full font-medium text-lg shadow-[0_4px_24px_rgba(242,232,70,0.15)] inline-flex items-center justify-center gap-2">Quero anunciar minha empresa</a></div>
+            <div class="mt-10"><a href="#diagnostico" class="btn-hover bg-[#F2E846] text-black px-8 py-4 rounded-full font-medium text-lg shadow-[0_4px_24px_rgba(242,232,70,0.15)] inline-flex items-center justify-center gap-2">Pedir diagnóstico gratuito</a></div>
         </section>
+
+<section id="diagnostico" class="px-6 lg:px-8 pb-20 max-w-4xl mx-auto" style="scroll-margin-top:110px">
+  <div class="glass-panel rounded-[2rem] p-6 md:p-10">
+    <h2 class="text-2xl md:text-4xl font-medium mb-4">Antes de aumentar a verba, olhe o caminho.</h2>
+    <p class="text-gray-400 mb-8 leading-relaxed">Peça um diagnóstico gratuito dos seus anúncios e do atendimento. Conte um pouco sobre sua empresa; a Bia, assistente da Metrix, entra em contato pelo WhatsApp para continuar a conversa.</p>
+    <form id="metrix-diagnostic-form" method="post" action="/leads/vale">
+      <div class="metrix-form-grid">
+        <label>Seu nome<input name="name" autocomplete="name" minlength="2" maxlength="100" required></label>
+        <label>Empresa<input name="company" autocomplete="organization" minlength="2" maxlength="160" required></label>
+        <label>WhatsApp com DDD<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(12) 99999-9999" maxlength="24" required></label>
+        <label>Cidade<input name="city" autocomplete="address-level2" minlength="2" maxlength="100" required></label>
+        <label>E-mail <span class="text-gray-500">(opcional)</span><input name="email" type="email" autocomplete="email" maxlength="160"></label>
+        <label>Sua empresa já anuncia? <span class="text-gray-500">(opcional)</span><select name="already_ads"><option value="">Selecione</option><option value="sim">Sim</option><option value="nao">Ainda não</option></select></label>
+      </div>
+      <div aria-hidden="true" style="position:absolute;left:-10000px"><label>Site<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label class="metrix-form-consent"><input name="consent" type="checkbox" required><span>Autorizo a Metrix a usar estes dados para atender meu pedido e entrar em contato pelo WhatsApp. <a href="/politica-de-privacidade.html" class="text-[#F2E846] underline">Política de privacidade</a>.</span></label>
+      <button type="submit" class="btn-hover bg-[#F2E846] text-black px-7 py-4 rounded-full font-medium">Pedir diagnóstico gratuito</button>
+      <p id="metrix-form-status" role="status" aria-live="polite" class="mt-5 text-sm leading-relaxed"></p>
+      <noscript><p class="mt-4">Ative o JavaScript para enviar o formulário ou <a href="https://wa.me/5511925663918" class="text-[#F2E846] underline">fale com a Metrix pelo WhatsApp</a>.</p></noscript>
+    </form>
+  </div>
+</section>
 
         <section class="py-20 px-6 lg:px-8 max-w-4xl mx-auto">
             <h2 class="text-2xl md:text-4xl font-medium mb-6 tracking-tight">Tráfego pago feito pra região</h2>
@@ -237,7 +268,7 @@
 
         <section class="py-20 px-6 lg:px-8 bg-[#050505] border-y border-white/5">
             <div class="max-w-4xl mx-auto text-center"><h2 class="text-2xl md:text-4xl font-medium mb-6 tracking-tight">Prova, não promessa</h2>
-            <p class="text-gray-400 text-lg leading-relaxed font-light mb-8">No case Encantos Artes Sagradas, cortamos o investimento pela metade e maximizamos o lucro real no 1º mês — <span class="text-white font-medium">ROAS 7.86x e 79.8% de margem</span>.</p>
+            <p class="text-gray-400 text-lg leading-relaxed font-light mb-8">Na Encantos e Artes Sagradas, nós acompanhamos os anúncios de Mercado Livre e Shopee junto com o catálogo e a disponibilidade dos produtos. O case apresenta como esse processo foi organizado.</p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center"><a href="/blog/case-encantos-artes-sagradas-roas-7x/" class="btn-hover glass-panel border border-white/10 px-6 py-3 rounded-full font-medium text-sm hover:border-[#F2E846]/30">Ver o case</a><a href="/case/" class="btn-hover glass-panel border border-white/10 px-6 py-3 rounded-full font-medium text-sm hover:border-[#F2E846]/30">Ver mais cases</a></div></div>
         </section>
 
@@ -267,7 +298,7 @@
         <section class="py-24 px-6 lg:px-8 max-w-4xl mx-auto text-center">
             <h2 class="text-3xl md:text-5xl font-medium mb-6 tracking-tight leading-tight">Sua empresa do Vale merece anúncio que <span class="italic text-transparent bg-clip-text bg-gradient-to-r from-[#FFF5A5] to-[#F2E846] pr-[0.1em]">traz cliente.</span></h2>
             <p class="text-gray-400 text-lg font-light mb-10">Vamos conversar sobre o seu negócio.</p>
-            <a href="https://wa.me/5511983414590?text=Quero%20tr%C3%A1fego%20pago%20para%20minha%20empresa%20no%20Vale%20do%20Para%C3%ADba" class="btn-hover bg-[#F2E846] text-black px-8 py-4 rounded-full font-medium text-lg inline-flex items-center gap-2">Falar com um especialista</a>
+            <a href="#diagnostico" class="btn-hover bg-[#F2E846] text-black px-8 py-4 rounded-full font-medium text-lg inline-flex items-center gap-2">Pedir diagnóstico gratuito</a>
         </section>
     </main>
 
@@ -307,5 +338,8 @@
         menu.querySelectorAll('a').forEach(function (a){ a.addEventListener('click', closeMenu); });
       })();
     </script>
+<script defer src="/landing-form.js?v=20261007"></script>
+<script defer src="/tracking-gtm.js?v=20261116" data-metrix-tracking="v1"></script>
+<script defer src="/linkedin-insight.js" data-metrix-linkedin-insight="v1"></script>
 </body>
 </html>

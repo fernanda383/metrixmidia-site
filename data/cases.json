@@ -1,11 +1,36 @@
 [
   {
+    "slug": "automacao-atendimento-whatsapp",
+    "title": "Atendimento no WhatsApp e CRM",
+    "segment": "Automação comercial | Venda consultiva",
+    "summary": "Implantação de atendimento inicial, qualificação, registro no CRM e passagem para a equipe. Case operacional com identidade do cliente preservada.",
+    "results": [
+      "Atendimento inicial",
+      "CRM integrado",
+      "Equipe humana"
+    ],
+    "tags": [
+      "WhatsApp",
+      "Automação",
+      "CRM"
+    ],
+    "thumb": "/static/cases/automacao-atendimento-whatsapp/thumb.svg"
+  },
+  {
     "slug": "encantos-artes-sagradas",
     "title": "Encantos e Artes Sagradas",
     "segment": "E-commerce | Artigos Religiosos",
-    "summary": "Primeiro mês sob gestão Metrix: faturamento bruto de R$70.291,65, lucro líquido de R$56.057,70 com 79.8% de margem e ROAS consolidado de 7.86x.",
-    "results": ["ROAS 7,86x", "79.8% Margem Líq.", "R$70.291,65 Faturamento"],
-    "tags": ["E-commerce", "Performance", "Multicanal"],
+    "summary": "Na Encantos e Artes Sagradas, nós acompanhamos os anúncios de Mercado Livre e Shopee junto com o catálogo e a disponibilidade dos produtos. O case apresenta como esse processo foi organizado.",
+    "results": [
+      "Gestão de catálogo",
+      "Mercado Livre",
+      "Shopee"
+    ],
+    "tags": [
+      "E-commerce",
+      "Performance",
+      "Multicanal"
+    ],
     "thumb": "/static/cases/encantos-artes-sagradas/thumb.png"
   },
   {
@@ -13,8 +38,16 @@
     "title": "Academia de Tênis de Mesa",
     "segment": "Esporte & Educação",
     "summary": "R$4,85 custo/conversa, 128 conversas e 7 matrículas em março de 2026",
-    "results": ["R$4,85 custo/conversa", "128 conversas — Mar 2026", "7 matrículas"],
-    "tags": ["Reposicionamento", "Social", "Ads"],
+    "results": [
+      "R$4,85 custo/conversa",
+      "128 conversas — Mar 2026",
+      "7 matrículas"
+    ],
+    "tags": [
+      "Reposicionamento",
+      "Social",
+      "Ads"
+    ],
     "thumb": "/static/cases/academia-tenis-de-mesa/thumb.webp"
   },
   {
@@ -22,8 +55,16 @@
     "title": "Smash House",
     "segment": "Delivery Local | Hamburgueria Artesanal",
     "summary": "Metodologia Metrix aplicada: pedidos triplicados e ROAS dobrado em 12 dias, com o mesmo investimento",
-    "results": ["Pedidos 3x", "ROAS 2x", "Mesmo investimento"],
-    "tags": ["Local", "Meta", "Delivery"],
+    "results": [
+      "Pedidos 3x",
+      "ROAS 2x",
+      "Mesmo investimento"
+    ],
+    "tags": [
+      "Local",
+      "Meta",
+      "Delivery"
+    ],
     "thumb": "/static/cases/smash-house/thumb.jpg"
   },
   {
@@ -31,8 +72,17 @@
     "title": "Editora Recriar",
     "segment": "E-commerce | Educação",
     "summary": "De ROAS 3,89x para 5,95x no Meta Ads e 9,15x no Google Desktop",
-    "results": ["ROAS 5,95x", "Google Desktop 9,15x", "+53% crescimento"],
-    "tags": ["Ads", "Meta", "Google", "Performance"],
+    "results": [
+      "ROAS 5,95x",
+      "Google Desktop 9,15x",
+      "+53% crescimento"
+    ],
+    "tags": [
+      "Ads",
+      "Meta",
+      "Google",
+      "Performance"
+    ],
     "thumb": "/static/cases/editora-recriar/roas-7dias-mar2026.png"
   },
   {
@@ -40,8 +90,16 @@
     "title": "Labtem",
     "segment": "Educação | Pós-graduação",
     "summary": "De ROAS 2,16x para 4,05x com segmentação por curso e budget flex",
-    "results": ["ROAS 4,05x", "+87% crescimento", "85% acima da mediana"],
-    "tags": ["Ads", "Meta", "Performance"],
+    "results": [
+      "ROAS 4,05x",
+      "+87% crescimento",
+      "85% acima da mediana"
+    ],
+    "tags": [
+      "Ads",
+      "Meta",
+      "Performance"
+    ],
     "thumb": "/static/cases/labtem/roas-7dias-mar2026.png"
   },
   {
@@ -49,8 +107,16 @@
     "title": "Victor Azevedo",
     "segment": "Infoproduto | Conteúdo",
     "summary": "Campanhas Meta Ads otimizadas para ROAS",
-    "results": ["ROAS 2,69x", "CPC R$0,49", "42 conversões"],
-    "tags": ["Ads", "Meta", "Performance"],
+    "results": [
+      "ROAS 2,69x",
+      "CPC R$0,49",
+      "42 conversões"
+    ],
+    "tags": [
+      "Ads",
+      "Meta",
+      "Performance"
+    ],
     "thumb": "/static/cases/victor-azevedo/thumb.webp"
   }
 ]
